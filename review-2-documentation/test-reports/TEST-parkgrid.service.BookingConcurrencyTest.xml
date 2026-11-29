@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="parkgrid.service.BookingConcurrencyTest" time="0.006" tests="1" errors="0" skipped="1" failures="0" flakes="0">
+  <properties/>
+  <testcase name="concurrentOverlappingRequestsAllowOnlyOneCommit" classname="parkgrid.service.BookingConcurrencyTest" time="0.0">
+    <skipped message="disabledWithoutDocker is true and Docker is not available"/>
+    <system-out><![CDATA[19:19:42.088 [main] INFO org.testcontainers.DockerClientFactory -- Testcontainers version: 2.0.5
+19:19:42.417 [main] INFO org.testcontainers.dockerclient.DockerMachineClientProviderStrategy -- docker-machine executable was not found on PATH ([C:\Program Files\Java\jdk-25.0.3\bin, C:\Users\suhan\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell, C:\Users\suhan\.codex\tmp\arg0-windows\codex-arg0sDBz1E, C:\Users\suhan\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\libheif\libheif\bin, C:\Users\suhan\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\jxrlib\jxrlib\bin, C:\Users\suhan\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\poppler\Library\bin, C:\Users\suhan\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\override, C:\Program Files\Common Files\Oracle\Java\javapath, C:\Windows\system32, C:\Windows, C:\Windows\System32\Wbem, C:\Windows\System32\WindowsPowerShell\v1.0\, C:\Windows\System32\OpenSSH\, C:\Program Files\nodejs\, C:\Users\suhan\AppData\Local\Programs\Python\Launcher\, C:\Users\suhan\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell, C:\Users\suhan\AppData\Local\Microsoft\WindowsApps, C:\Users\suhan\AppData\Roaming\npm, C:\Users\suhan\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\fallback, C:\Users\suhan\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\bin, C:\Users\suhan\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\git\cmd, C:\Users\suhan\AppData\Local\OpenAI\Codex\bin\0354bc6c584f210c, C:\Users\suhan\AppData\Local\OpenAI\Codex\bin\0ab0e7a8f3779036])
+19:19:42.418 [main] ERROR org.testcontainers.dockerclient.DockerClientProviderStrategy -- Could not find a valid Docker environment. Please check configuration. Attempted configurations were:
+As no valid configuration was found, execution cannot continue.
+See https://java.testcontainers.org/on_failure.html for more details.
+]]></system-out>
+  </testcase>
+</testsuite>
